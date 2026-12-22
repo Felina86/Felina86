@@ -2,7 +2,7 @@
 
 ### Information Technology Student | Aspiring Software Engineer
 
-I'm an Information Technology student at the University of Science, VNU-HCM (HCMUS), specializing in Computer Vision.
+I'm an Information Technology student at the University of Science, VNU-HCM (HCMUS).
 
 I'm interested in software development, backend systems, and problem-solving. I enjoy building projects and continuously improving my programming skills.
 
